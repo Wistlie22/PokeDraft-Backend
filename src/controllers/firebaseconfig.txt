@@ -1,0 +1,21 @@
+// Import the functions you need from the SDKs you need
+import { initializeApp } from "firebase/app";
+import { getAnalytics } from "firebase/analytics";
+// TODO: Add SDKs for Firebase products that you want to use
+// https://firebase.google.com/docs/web/setup#available-libraries
+
+// Your web app's Firebase configuration
+// For Firebase JS SDK v7.20.0 and later, measurementId is optional
+const firebaseConfig = {
+  apiKey: "AIzaSyCNEDspNXHJCxO1PQaiX1LWEgqqFi85U1c",
+  authDomain: "pokemon-draft-b8cef.firebaseapp.com",
+  projectId: "pokemon-draft-b8cef",
+  storageBucket: "pokemon-draft-b8cef.firebasestorage.app",
+  messagingSenderId: "605808535140",
+  appId: "1:605808535140:web:5d9a3c9277f92ac7302171",
+  measurementId: "G-XBDJ9P3G38"
+};
+
+// Initialize Firebase
+const app = initializeApp(firebaseConfig);
+const analytics = getAnalytics(app);

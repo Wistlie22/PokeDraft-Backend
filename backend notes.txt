@@ -1,0 +1,52 @@
+
+NOTES:
+
+package.json  (I.E Blueprint) ->
+
+-defines scripts and libraries
+-scripts are needed to automatically start the program (server.ts)
+-libraries are here so that other people can automatically copy the libraries
+
+
+packagelock.json -> 
+
+
+it makes the exact verson of every dependency or library (EVERYHTING in the blue print )
+
+.env = environment variables that can be global , never shared to git 
+
+tsconfig.json tells how typescript should be formatted.
+
+
+
+
+
+app.js
+
+-> creates the EXPRESS app, sets up middle tier, and the routes (where routes should be handled ), exports app to server so server starts it.
+
+
+
+cors  - allows frontend to talk to backend (tHIS!)
+express - framework for THIS backend (parses backend requests )
+mongoose  - allows CALLS to the MONGO DB
+
+
+routes.ts
+
+tldr: a highway for API calls
+- sets up apicalls by mounting calls on the router (highway)
+
+
+
+controller.ts 
+
+defines WHAT the route call does for each api call
+(response codes, and generic GETS PUTS and PATCHES based on model.ts)
+it QUERIES for the ACTUAL information.
+
+pokkemon.ts
+
+we have a typescript interface (what a pokemon object looks like to EXPRESS)
+we have a mongoose scheema (what pokemon object looks like to MONGODB)
+model is what we use to query the database useing the 2

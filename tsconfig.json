@@ -1,0 +1,11 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",               // Output JavaScript version
+    "module": "CommonJS",             // Node.js module system
+    "rootDir": "src",                 // Where your TypeScript lives
+    "outDir": "dist",                 // Where compiled JS goes
+    "strict": true,                   // Enables all strict type checks
+    "esModuleInterop": true,         // Allows default imports from CommonJS
+    "skipLibCheck": true             // Skips type checks on dependencies
+  }
+}
